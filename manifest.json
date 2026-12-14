@@ -1,0 +1,25 @@
+{
+  "name": "VetCare TZ - Kumbukumbu za Mifugo",
+  "short_name": "VetCare TZ",
+  "description": "Mfumo wa wateja, daftari la matibabu, chanjo, madeni, na vikumbusho vya marudio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f0fdfa",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "vetcare-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "vetcare-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
